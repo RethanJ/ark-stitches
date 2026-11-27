@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rethanj.github.io/ark-stitches/sitemap.xml
